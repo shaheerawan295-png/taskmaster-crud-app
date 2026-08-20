@@ -34,7 +34,7 @@ function App() {
   return (
     <div className="app">
       <div className="header">
-        <div className="logo">💎</div>
+        <div className="logo"></div>
         <h1 className="app-title">TaskMaster Elite</h1>
         <p className="subtitle">Professional task management with full CRUD</p>
       </div>
@@ -54,7 +54,7 @@ function App() {
 
       {editingTodo && (
         <div className="update-form">
-          <h3 className="section-title">✏️ Edit Task</h3>
+          <h3 className="section-title">Edit Task</h3>
           <form onSubmit={saveEdit} style={{ display: 'flex', gap: '10px' }}>
             <input
               type="text"
@@ -64,7 +64,7 @@ function App() {
               autoFocus
             />
             <button type="submit" className="save-btn">
-              💾 Save
+              Save
             </button>
             <button
               type="button"
@@ -77,7 +77,7 @@ function App() {
         </div>
       )}
 
-      <h2 className="section-title">📋 Your Tasks ({todos.length})</h2>
+      <h2 className="section-title">Your Tasks ({todos.length})</h2>
 
       <ul className="todo-list">
         {todos.map((todo) => (
@@ -101,7 +101,7 @@ function App() {
 
       {todos.length === 0 && (
         <div className="empty-state">
-          <div className="empty-icon">💎</div>
+          <div className="empty-icon"></div>
           <p>No tasks yet. Add your first task above!</p>
         </div>
       )}
